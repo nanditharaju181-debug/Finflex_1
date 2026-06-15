@@ -1,0 +1,6 @@
+{
+  "name": "FinFlex",
+  "description": "An interactive utility-first spending calculator that sets daily thresholds, tracks budgets, and parses entries using Gemini, featuring a sleek, high-contrast dark mode design.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
